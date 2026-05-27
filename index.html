@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Vórtice — Periódico Digital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header>
+  <div class="top-bar">
+    <span id="fecha-actual"></span>
+    <div class="breaking-ticker">
+      <span class="breaking-label">ÚLTIMA HORA</span>
+      <span class="ticker-content">
+        Cumbre climática: líderes mundiales firman acuerdo histórico &nbsp;●&nbsp;
+        Mercados al alza tras anuncio del banco central &nbsp;●&nbsp;
+        Descubren nueva especie en el Amazonas &nbsp;●&nbsp;
+        Tecnología cuántica revoluciona las telecomunicaciones &nbsp;●&nbsp;
+        Cumbre climática: líderes mundiales firman acuerdo histórico &nbsp;●&nbsp;
+        Mercados al alza tras anuncio del banco central
+      </span>
+    </div>
+    <span>Edición digital</span>
+  </div>
+
+  <div class="logo-area">
+    <div class="logo-name">El&nbsp;<span>Vórtice</span></div>
+    <div class="logo-sub">Periodismo sin fronteras · Fundado 2024</div>
+  </div>
+
+  <nav>
+    <a href="#" class="active">Inicio</a>
+    <a href="#">Política</a>
+    <a href="#">Economía</a>
+    <a href="#">Ciencia</a>
+    <a href="#">Cultura</a>
+    <a href="#">Deportes</a>
+    <a href="#">Mundo</a>
+    <a href="#">Opinión</a>
+    <a href="#">Video</a>
+  </nav>
+</header>
+
+<!-- ═══ VIDEO CSS ═══ -->
+<section class="video-hero">
+  <div class="video-title">▶ Transmisión en vivo</div>
+  <div class="css-video-wrapper">
+    <div class="css-video" id="cssVideo">
+      <!-- cielo -->
+      <div class="sky"></div>
+
+      <!-- estrellas generadas por JS -->
+
+      <!-- sol/luna -->
+      <div class="orb"></div>
+
+      <!-- edificios -->
+      <div class="city" id="city"></div>
+
+      <!-- calle y carros -->
+      <div class="road" id="road"></div>
+
+      <!-- overlays UI -->
+      <div class="live-badge">EN VIVO</div>
+      <div class="video-caption">
+        <strong>Ciudad de México ·</strong> Vista nocturna en tiempo real — La metrópoli que nunca duerme
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MAIN ═══ -->
+<main>
+
+  <!-- PORTADA -->
+  <div class="section-label">Portada</div>
+  <div class="portada">
+
+    <div class="nota-principal">
+      <div class="nota-categoria">Reportaje Especial</div>
+      <h2>La <em>revolución</em> del periodismo digital transforma la forma de informar al mundo</h2>
+      <p class="nota-bajada">
+        Una nueva era de medios nacidos en internet redefine la relación entre el lector y la noticia.
+        Algoritmos, realidad aumentada y comunidades globales construyen juntos el relato de la actualidad.
+        El lector ya no es espectador: es co-autor de la historia.
+      </p>
+      <div class="nota-img-placeholder">
+        <div class="foto-css"></div>
+      </div>
+    </div>
+
+    <div class="col-lateral">
+      <div class="nota-lateral">
+        <span class="tag rojo">Urgente</span>
+        <h3>Parlamento aprueba histórica reforma constitucional con apoyo récord</h3>
+        <p>La sesión extraordinaria culminó a las 3 de la madrugada con 312 votos a favor.</p>
+      </div>
+      <div class="nota-lateral">
+        <span class="tag azul">Economía</span>
+        <h3>El peso recupera terreno y rompe barrera psicológica frente al dólar</h3>
+        <p>Analistas atribuyen el repunte a datos positivos del sector exportador.</p>
+      </div>
+      <div class="nota-lateral">
+        <span class="tag cian">Ciencia</span>
+        <h3>NASA confirma agua líquida bajo la superficie de Europa, luna de Júpiter</h3>
+        <p>El hallazgo abre nuevas hipótesis sobre la posibilidad de vida extraterrestre.</p>
+      </div>
+      <div class="nota-lateral">
+        <span class="tag naranja">Cultura</span>
+        <h3>Festival Internacional de Cine anuncia selección con 48 países participantes</h3>
+        <p>México lidera con seis producciones en competencia oficial este año.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRID DE NOTICIAS -->
+  <div class="section-label">Lo más leído hoy</div>
+  <div class="noticias-grid">
+
+    <div class="noticia-card">
+      <span class="numero">01</span>
+      <span class="tag rojo">Política</span>
+      <h3>Elecciones regionales marcan nuevo mapa de poder en seis estados clave</h3>
+      <p>Los resultados preliminares revelan un vuelco inesperado en municipios históricamente dominados por el oficialismo.</p>
+      <div class="autor">Por Ana Guerrero · hace 2h</div>
+    </div>
+
+    <div class="noticia-card">
+      <span class="numero">02</span>
+      <span class="tag azul">Tecnología</span>
+      <h3>Inteligencia artificial genera su primer noticiero completamente autónomo</h3>
+      <p>La transmisión de 30 minutos fue producida, escrita y presentada sin intervención humana directa.</p>
+      <div class="autor">Por Luis Ramírez · hace 4h</div>
+    </div>
+
+    <div class="noticia-card">
+      <span class="numero">03</span>
+      <span class="tag cian">Medio Ambiente</span>
+      <h3>Arrecifes de coral del Pacífico muestran signos inesperados de recuperación</h3>
+      <p>Científicos registran colonias nuevas en zonas que habían sido declaradas extintas hace tres años.</p>
+      <div class="autor">Por Marta Solís · hace 5h</div>
+    </div>
+
+    <div class="noticia-card">
+      <span class="numero">04</span>
+      <span class="tag naranja">Deportes</span>
+      <h3>Selección nacional clasifica al mundial sub-20 con récord de victorias consecutivas</h3>
+      <p>El equipo cerró la fase eliminatoria con ocho triunfos y solo cuatro goles en contra.</p>
+      <div class="autor">Por Carlos Vega · hace 6h</div>
+    </div>
+
+    <div class="noticia-card">
+      <span class="numero">05</span>
+      <span class="tag rojo">Salud</span>
+      <h3>Vacuna experimental contra el dengue supera fase tres con resultados sobresalientes</h3>
+      <p>La eficacia del 94% en ensayos clínicos abre la puerta a su distribución masiva en 2026.</p>
+      <div class="autor">Por Sofía Herrera · hace 8h</div>
+    </div>
+
+    <div class="noticia-card">
+      <span class="numero">06</span>
+      <span class="tag azul">Mundo</span>
+      <h3>Unión Europea adopta nuevo marco legal para regular la economía digital transfronteriza</h3>
+      <p>Las 27 naciones miembro acuerdan impuesto mínimo del 15% para plataformas tecnológicas globales.</p>
+      <div class="autor">Por Pablo Torres · hace 9h</div>
+    </div>
+
+  </div>
+
+  <!-- BANNER CENTRAL -->
+  <div class="banner-central">
+    <h2>El Mundo Nunca Para</h2>
+    <p>Cobertura 24/7 · Sin pausa · Sin filtros</p>
+  </div>
+
+  <!-- OPINIÓN -->
+  <div class="section-label">Opinión</div>
+  <div class="opinion-grid">
+
+    <div class="op-card">
+      <div class="op-avatar" style="--col: #D72638;">AG</div>
+      <blockquote style="border-color: #D72638;">
+        "La democracia no muere de un golpe; muere de mil silencios editoriales. El periodismo independiente es el último antídoto contra la opacidad del poder."
+      </blockquote>
+      <div class="op-author" style="color: #D72638;">Alma García · Directora Editorial</div>
+    </div>
+
+    <div class="op-card">
+      <div class="op-avatar" style="--col: #1A1A6E;">RM</div>
+      <blockquote style="border-color: #1A1A6E;">
+        "La inteligencia artificial no reemplazará al periodista; reemplazará al periodista que no sepa usarla. El futuro pertenece a quienes preguntan mejor."
+      </blockquote>
+      <div class="op-author" style="color: #1A1A6E;">Roberto Medina · Editor de Tecnología</div>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-logo">El&nbsp;<span>Vórtice</span></div>
+  <p>Periodismo independiente desde 2024</p>
+  <div class="footer-links">
+    <a href="#">Inicio</a>
+    <a href="#">Política</a>
+    <a href="#">Economía</a>
+    <a href="#">Ciencia</a>
+    <a href="#">Cultura</a>
+    <a href="#">Contacto</a>
+    <a href="#">Privacidad</a>
+  </div>
+  <p>© 2026 El Vórtice · Todos los derechos reservados</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
